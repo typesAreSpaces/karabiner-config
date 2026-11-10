@@ -417,7 +417,7 @@
                         ]
                     },
                     {
-                        "description": "Mouse Control+Option+right click: zoom out",
+                        "description": "Mouse Control+Command+right click: zoom out",
                         "manipulators": [
                             {
                                 "conditions": [
@@ -432,7 +432,7 @@
                                     }
                                 ],
                                 "from": {
-                                    "modifiers": { "mandatory": ["control", "option"] },
+                                    "modifiers": { "mandatory": ["control", "command"] },
                                     "pointing_button": "button2"
                                 },
                                 "to": [
@@ -446,7 +446,7 @@
                         ]
                     },
                     {
-                        "description": "Mouse Control+Option+left click: zoom in",
+                        "description": "Mouse Control+Command+left click: zoom in",
                         "manipulators": [
                             {
                                 "conditions": [
@@ -461,7 +461,7 @@
                                     }
                                 ],
                                 "from": {
-                                    "modifiers": { "mandatory": ["control", "option"] },
+                                    "modifiers": { "mandatory": ["control", "command"] },
                                     "pointing_button": "button1"
                                 },
                                 "to": [

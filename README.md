@@ -43,7 +43,7 @@ application conditions do not distinguish text fields from other app content.
 
 Mouse zoom applies only in those same apps and only to the configured Logitech
 devices (`1133:45085` and `1133:49283`). Button 5 zooms in and button 4 zooms out.
-Control+Option+left/right click also zooms in/out; ordinary Control-click remains
+Control+Command+left/right click also zooms in/out; ordinary Control-click remains
 available for context menus.
 
 ## Why the shortcuts changed
