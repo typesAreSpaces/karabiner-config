@@ -41,8 +41,10 @@ The mode remains enabled when switching apps and also affects text fields in
 supported apps. Press Escape or tap Caps Lock before typing text; Karabiner's
 application conditions do not distinguish text fields from other app content.
 
-Mouse zoom applies only in those same apps and only to the configured Logitech
-devices (`1133:45085` and `1133:49283`). Button 5 zooms in and button 4 zooms out.
+Mouse zoom applies globally to enabled pointing devices, excluding the Apple
+internal keyboard/trackpad (`1452:641`). The configured Logitech devices include
+`1133:45085`, `1133:49283`, and the Ergo M575S (`1133:45121`, Bluetooth).
+Button 5 zooms in and button 4 zooms out.
 Control+Command+left/right click also zooms in/out; ordinary Control-click remains
 available for context menus.
 

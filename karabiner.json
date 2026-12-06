@@ -596,6 +596,14 @@
                 {
                     "identifiers": {
                         "is_pointing_device": true,
+                        "product_id": 45121,
+                        "vendor_id": 1133
+                    },
+                    "ignore": false
+                },
+                {
+                    "identifiers": {
+                        "is_pointing_device": true,
                         "product_id": 45085,
                         "vendor_id": 1133
                     },
